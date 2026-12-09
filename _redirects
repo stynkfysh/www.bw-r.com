@@ -1,0 +1,7 @@
+/t/*  https://www.brianward.com/t/:splat  302
+/i/*  https://www.brianward.com/i/:splat  302
+/q/*  https://www.brianward.com/q/:splat  302
+/u    https://www.brianward.com/upload-photos  302
+/u/   https://www.brianward.com/upload-photos  302
+/pay  https://www.brianward.com/  302
+/*    https://www.brianward.com/  301
